@@ -1,19 +1,20 @@
 int lengthOfLongestSubstring(String s){
+        int count = 0 ;
         int left = 0 ;
-        int cont = 0 ;
         Set<String>set = {};
         for(int i = 0 ; i < s.length ; i++){
-              if(!set.add(s[i])){
-                  while(!set.add(s[i])){
-                      set.remove(s[i]);
-                      left++;
-                  }
-              }
-              if(set.length > cont) cont = set.length ;
+            if(set.add(s[i]));//3 wke 
+            else {
+                while(!set.add(s[i])){
+                    set.remove(s[left]);// w
+                    left++;//2
+                }
+            }
+            if(set.length > count)count = set.length ;//2
         }
-        return cont ;
+        return count ;
 }
 void main(){
-            String s = "aar";
+            String s = "pwwkew";
             print(lengthOfLongestSubstring(s));
 }
