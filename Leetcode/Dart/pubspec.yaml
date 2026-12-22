@@ -1,0 +1,5 @@
+name: problem_solving
+environment:
+  sdk: ^3.0.0
+dependencies:
+  collection: ^1.19.1
